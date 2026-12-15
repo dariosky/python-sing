@@ -1,6 +1,10 @@
 sing
 ====
 
+.. warning::
+
+   Project retired — December 2026. This package is no longer maintained. Existing releases remain available for historical use, but no fixes, security updates or compatibility updates are planned. For new projects, consider OS-managed scheduling or established file-locking libraries such as filelock or portalocker. On Linux, flock is another option.
+
 |pypi| |build| |Documentation Status| |Updates|
 
 Ensure a single process is running. Using lockfile and process checking.
